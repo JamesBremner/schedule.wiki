@@ -1,6 +1,14 @@
 The specifications for a scheduling problem are read from a space delimited text file.  The file contains lines specifying:
+*  shifts
 *  jobs to which resources can be assigned
 *  resources which can be assigned to jobs
+
+# Shift lines
+
+| Field | Description |
+|---|---|
+1 | "s" | Specifies a shift line
+2 | integer | Number of shifts to schedule
 
 # Resource lines
 
@@ -24,6 +32,7 @@ A resource can have any number of abilities, including none
 # Example
 
 ```
+s 1
 r Alice canUseDrill
 r Bob canUseDigger
 r Chad canUseDrill
