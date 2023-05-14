@@ -22,5 +22,13 @@ It is necessary to make a schedule so that all work is done in a minimum of time
 | Field | Description |
 |---|---|
 1 | "s" | Specifies a stage line
-2 | mid | integer Machine id
+2 | mid | integer Machine type
 3 | duration | integer
+
+
+# Machine
+
+| Field | Description |
+|---|---|
+1 | "m" | Specifies a machine line
+2 | type | integer Machine type
